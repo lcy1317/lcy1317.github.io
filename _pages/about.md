@@ -30,31 +30,31 @@ Zero Trust 6G Wireless Blockchain Networks!
       <a class="proj-btn proj-btn-primary" href="/guomi-gpu/">🚀 Live Interactive Dashboard</a>
       <a class="proj-btn" href="/guomi-gpu/#sec-baseline">⚡ vs SOTA Baselines</a>
       <a class="proj-btn" href="https://github.com/lcy1317/guomi-gpu" target="_blank" rel="noopener">💻 GitHub Repo</a>
-      <a class="proj-btn" href="/guomi-gpu/guomi_v9_gpu_matrix.csv" target="_blank">📊 330-Row CSV</a>
+      <a class="proj-btn" href="/guomi-gpu/guomi_v9_gpu_matrix.csv" target="_blank">📊 360-Row CSV</a>
     </div>
   </div>
 
   <p style="margin:0.4em 0 0.6em 0;font-size:0.92em;color:#334155;">
-    High-performance native CUDA acceleration framework for Chinese commercial cryptography (<strong>SM2 / SM3 / SM4 / SM9</strong>, <code>sm_80..sm_120</code>), featuring GB/T-compliant C++ batch APIs, <code>35/35</code> standard &amp; boundary compliance tests, <code>20/20</code> GmSSL 3.x interop tests, and a unified <strong>11-GPU (7 Dedicated Bare-Metal + 4 Vast.ai Reference)</strong> v10.0 benchmark suite.
+    High-performance native CUDA acceleration framework for Chinese commercial cryptography (<strong>SM2 / SM3 / SM4 / SM9</strong>, <code>sm_80..sm_120</code>), featuring GB/T-compliant C++ batch APIs, <code>35/35</code> standard &amp; boundary compliance tests, <code>20/20</code> GmSSL 3.x interop tests, and a unified <strong>12-GPU (7 Dedicated Bare-Metal + 5 Vast.ai Reference)</strong> v10.0 benchmark suite including an identical <strong>RTX 3080 (68 SMs)</strong> directly compared against GAPS Table 4.
   </p>
 
   <div class="proj-notice">
     <strong>Scope &amp; Attribution Notice:</strong> Non-academic engineering project provided for practitioners who need SM cryptographic computation optimization. Released under MIT License — <strong>must not be claimed as self-developed</strong>; please attribute the source (<code>guomi-gpu</code> / <code>lcy1317</code>).
   </div>
 
-  <a class="proj-preview" href="/guomi-gpu/" title="Click to open the interactive v10.0 11-GPU dashboard">
-    <img src="images/guomi_gpu_v10_preview.png" alt="guomi-gpu v10.0 11-GPU Interactive Dashboard Preview" />
+  <a class="proj-preview" href="/guomi-gpu/" title="Click to open the interactive v10.0 12-GPU dashboard">
+    <img src="images/guomi_gpu_v10_preview.png" alt="guomi-gpu v10.0 12-GPU Interactive Dashboard Preview" />
   </a>
 
   <div class="proj-kpis">
+    <div class="proj-kpi"><span class="proj-kpi-k">Same-GPU 3080 vs GAPS T4</span><span class="proj-kpi-v">5.13× – 34.33×</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">RTX 5060 Ti Strict UB</span><span class="proj-kpi-v">96.91% / 96.99%</span></div>
-    <div class="proj-kpi"><span class="proj-kpi-k">11-GPU v10.0 Matrix</span><span class="proj-kpi-v">330 / 330 Verified</span></div>
+    <div class="proj-kpi"><span class="proj-kpi-k">12-GPU v10.0 Matrix</span><span class="proj-kpi-v">360 / 360 Verified</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Peak SM9 Pairing (5090)</span><span class="proj-kpi-v">5.32M op/s (33.44×)</span></div>
-    <div class="proj-kpi"><span class="proj-kpi-k">Tier-3 E2E SM2 (5060 Ti)</span><span class="proj-kpi-v">6.76M Sign / 4.32M Ver</span></div>
   </div>
 
   <details open style="margin-top:0.6em;">
-    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">v10.0 11-GPU Benchmark Highlights (Click to toggle · <a href="/guomi-gpu/">Open Full 30-Op Interactive Charts →</a>)</summary>
+    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">v10.0 12-GPU Benchmark Highlights (Click to toggle · <a href="/guomi-gpu/">Open Full 30-Op Interactive Charts →</a>)</summary>
     <div class="proj-tbl-wrap">
       <table class="proj-tbl">
         <thead>
@@ -70,6 +70,7 @@ Zero Trust 6G Wireless Blockchain Networks!
           </tr>
         </thead>
         <tbody>
+          <tr><td><strong>RTX 3080</strong></td><td>Vast.ai (380W)</td><td>sm_86 · 68</td><td class="num">3,451.3 Gbps (13.65×)</td><td class="num">1,869.9 Gbps (1.49×)</td><td class="num">307.4M (36.7×)</td><td class="num">11.26M (3.48×)</td><td class="num"><strong>0.82M (5.13× same-GPU)</strong></td></tr>
           <tr><td><strong>RTX 4060 Ti</strong></td><td>Bare-Metal</td><td>sm_89 · 34</td><td class="num">1,987.0 Gbps (8.70×)</td><td class="num">1,008.6 Gbps (1.18×)</td><td class="num">139.1M (27.4×)</td><td class="num">6.64M (3.71×)</td><td class="num">0.85M (5.32×)</td></tr>
           <tr><td><strong>RTX 4070 SUPER</strong></td><td>Bare-Metal</td><td>sm_89 · 56</td><td class="num">3,224.4 Gbps (9.08×)</td><td class="num">1,759.1 Gbps (1.20×)</td><td class="num">267.8M (26.5×)</td><td class="num">12.93M (3.86×)</td><td class="num">1.58M (9.92×)</td></tr>
           <tr><td><strong>RTX 4080 SUPER</strong></td><td>Vast.ai (320W)</td><td>sm_89 · 80</td><td class="num">4,738.5 Gbps (10.13×)</td><td class="num">2,586.1 Gbps (1.55×)</td><td class="num">369.3M (29.2×)</td><td class="num">15.96M (3.88×)</td><td class="num">1.89M (11.86×)</td></tr>
