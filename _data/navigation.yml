@@ -3,6 +3,12 @@ main:
   - title: "About Me"
     url: "/#about-me"
 
+  - title: "Projects"
+    url: "/#projects"
+
+  - title: "guomi-gpu Live"
+    url: "/guomi-gpu/"
+
   # - title: "News"
   #   url: "/#-news"
 
