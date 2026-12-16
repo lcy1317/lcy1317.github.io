@@ -30,7 +30,7 @@ Zero Trust 6G Wireless Blockchain Networks!
       <a class="proj-btn proj-btn-primary" href="/guomi-gpu/">🚀 Live Interactive Dashboard</a>
       <a class="proj-btn" href="/guomi-gpu/#sec-baseline">⚡ vs SOTA Baselines</a>
       <a class="proj-btn" href="https://github.com/lcy1317/guomi-gpu" target="_blank" rel="noopener">💻 GitHub Repo</a>
-      <a class="proj-btn" href="/guomi-gpu/guomi_v9_gpu_matrix.csv" target="_blank">📊 360-Row CSV</a>
+      <a class="proj-btn" href="/guomi-gpu/guomi_v12_gpu_matrix.csv" target="_blank">📊 360-Row CSV</a>
     </div>
   </div>
 
@@ -43,7 +43,7 @@ Zero Trust 6G Wireless Blockchain Networks!
   </div>
 
   <a class="proj-preview" href="/guomi-gpu/" title="Click to open the interactive v12.0 12-GPU dashboard">
-    <img src="images/guomi_gpu_v10_preview.png" alt="guomi-gpu v12.0 12-GPU Interactive Dashboard Preview" />
+    <img src="images/guomi_gpu_v12_preview.png" alt="guomi-gpu v12.0 12-GPU Interactive Dashboard Preview" />
   </a>
 
   <div class="proj-kpis">
