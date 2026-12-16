@@ -39,7 +39,7 @@ Zero Trust 6G Wireless Blockchain Networks!
   </p>
 
   <div class="proj-notice">
-    <strong>Scope &amp; Attribution Notice:</strong> Non-academic engineering project provided for practitioners who need SM cryptographic computation optimization. Released under MIT License — <strong>must not be claimed as self-developed</strong>; please attribute the source (<code>guomi-gpu</code> / <code>lcy1317</code>).
+    <strong>License &amp; Attribution Notice:</strong> Provided for practitioners who need SM cryptographic computation optimization. Released under MIT License — <strong>must not be claimed as self-developed</strong>; please attribute the source (<code>guomi-gpu</code> / <code>lcy1317</code>).
   </div>
 
   <a class="proj-preview" href="/guomi-gpu/" title="Click to open the interactive v12.0 12-GPU dashboard">
