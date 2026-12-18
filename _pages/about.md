@@ -50,45 +50,46 @@ Zero Trust 6G Wireless Blockchain Networks!
   <div class="proj-kpis">
     <div class="proj-kpi"><span class="proj-kpi-k">Same-GPU 3080 vs GAPS T4</span><span class="proj-kpi-v">5.93× – 31.87×</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">RTX 5060 Ti v13.1 Roofline</span><span class="proj-kpi-v">95.32% (24-op Mean)</span></div>
-    <div class="proj-kpi"><span class="proj-kpi-k">12-GPU v13.1 Matrix</span><span class="proj-kpi-v">360 / 360 Verified</span></div>
+    <div class="proj-kpi"><span class="proj-kpi-k">13-Accel v13.1 Matrix</span><span class="proj-kpi-v">384 / 384 Verified</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Ascend 910B2 (CANN Branch)</span><span class="proj-kpi-v">95.49% Roofline · 24/24</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Peak SM9 Pairing (5090)</span><span class="proj-kpi-v">5.74M op/s</span></div>
   </div>
 
   <details open style="margin-top:0.6em;">
-    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">v13.1 12-GPU Benchmark Highlights (Click to toggle · <a href="/guomi-gpu/">Open Full 30-Op Interactive Charts →</a>)</summary>
+    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">v13.1 12-GPU + Ascend 910B2 Benchmark Highlights (Click to toggle · <a href="/guomi-gpu/">Open Full 30-Op Interactive Charts →</a>)</summary>
     <div class="proj-tbl-wrap">
       <table class="proj-tbl">
         <thead>
           <tr>
-            <th>GPU Model</th>
-            <th>Env</th>
-            <th>Arch / SMs</th>
-            <th class="num">SM3 Multi (64B Ratio)</th>
-            <th class="num">SM4-CTR Best (Same GPU)</th>
-            <th class="num">SM2 Sign (Same GPU)</th>
+            <th>Accelerator</th>
+            <th>Env / Branch</th>
+            <th>Arch / Cores</th>
+            <th class="num">SM3 Multi (64B Ratio / UB)</th>
+            <th class="num">SM4-CTR Best (Same GPU / UB)</th>
+            <th class="num">SM2 Sign (Same GPU / UB)</th>
             <th class="num">SM2 Verify</th>
             <th class="num">SM9 Pairing</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td><strong>RTX 3080</strong></td><td>Vast.ai (320W)</td><td>sm_86 · 68</td><td class="num">3,186.5 Gbps (10.91×)</td><td class="num">1,765.9 Gbps (1.47×)</td><td class="num">294.9M (35.9×)</td><td class="num">11.52M (3.74×)</td><td class="num"><strong>0.94M (5.93× same-GPU)</strong></td></tr>
-          <tr><td><strong>RTX 4060 Ti</strong></td><td>Bare-Metal</td><td>sm_89 · 34</td><td class="num">2,062.8 Gbps (4.94×)</td><td class="num">1,007.6 Gbps (1.18×)</td><td class="num">169.0M (33.2×)</td><td class="num">8.47M (4.72×)</td><td class="num">1.09M</td></tr>
-          <tr><td><strong>RTX 4070 SUPER</strong></td><td>Bare-Metal</td><td>sm_89 · 56</td><td class="num">3,220.2 Gbps (5.78×)</td><td class="num">1,741.0 Gbps (1.19×)</td><td class="num">274.3M (27.1×)</td><td class="num">14.34M (4.27×)</td><td class="num">1.84M</td></tr>
-          <tr><td><strong>RTX 4080 SUPER</strong></td><td>Vast.ai (320W)</td><td>sm_89 · 80</td><td class="num">4,823.2 Gbps (6.40×)</td><td class="num">2,527.8 Gbps (1.27×)</td><td class="num">359.5M (25.9×)</td><td class="num">20.65M (4.52×)</td><td class="num">2.61M</td></tr>
-          <tr><td><strong>RTX 4090</strong></td><td>Bare-Metal</td><td>sm_89 · 128</td><td class="num">6,897.8 Gbps (10.99×)</td><td class="num">3,701.4 Gbps (1.20×)</td><td class="num">531.9M (31.8×)</td><td class="num">29.95M (4.47×)</td><td class="num">3.92M</td></tr>
-          <tr><td><strong>RTX 5060</strong></td><td>Bare-Metal</td><td>sm_120 · 30</td><td class="num">2,155.4 Gbps (6.22×)</td><td class="num">1,237.1 Gbps (1.61×)</td><td class="num">223.4M (39.8×)</td><td class="num">9.07M (4.34×)</td><td class="num">1.18M</td></tr>
-          <tr><td><strong>RTX 5060 Ti</strong></td><td>Bare-Metal</td><td>sm_120 · 36</td><td class="num">2,837.7 Gbps (6.06×)</td><td class="num">1,495.0 Gbps (1.60×)</td><td class="num">264.9M (35.7×)</td><td class="num">11.28M (4.46×)</td><td class="num">1.47M</td></tr>
-          <tr><td><strong>RTX 5070</strong></td><td>Vast.ai (180W)</td><td>sm_120 · 48</td><td class="num">3,451.7 Gbps (4.99×)</td><td class="num">1,950.4 Gbps (1.55×)</td><td class="num">335.6M (35.9×)</td><td class="num">14.07M (4.12×)</td><td class="num">1.85M</td></tr>
-          <tr><td><strong>RTX 5070 Ti</strong></td><td>Bare-Metal</td><td>sm_120 · 70</td><td class="num">5,150.9 Gbps (7.97×)</td><td class="num">2,825.9 Gbps (1.62×)</td><td class="num">481.7M (38.5×)</td><td class="num">20.61M (4.62×)</td><td class="num">2.71M</td></tr>
-          <tr><td><strong>RTX 5080</strong></td><td>Bare-Metal</td><td>sm_120 · 84</td><td class="num">5,692.1 Gbps (7.38×)</td><td class="num">3,205.9 Gbps (1.55×)</td><td class="num">519.1M (36.7×)</td><td class="num">23.23M (4.77×)</td><td class="num">3.03M</td></tr>
-          <tr><td><strong>RTX 5090</strong></td><td>Vast.ai (500W)</td><td>sm_120 · 170</td><td class="num">10,596.3 Gbps (9.73×)</td><td class="num">5,890.8 Gbps (1.39×)</td><td class="num">868.5M (36.4×)</td><td class="num">42.57M (4.83×)</td><td class="num"><strong>5.74M</strong></td></tr>
-          <tr><td><strong>B200</strong></td><td>Vast.ai (1000W)</td><td>sm_100 · 148</td><td class="num">8,251.9 Gbps (1.96×)</td><td class="num">4,531.6 Gbps (1.77×)</td><td class="num">752.9M (28.2×)</td><td class="num">24.02M (2.99×)</td><td class="num">3.45M</td></tr>
+          <tr><td><strong>RTX 3080</strong></td><td>Vast.ai (320W)</td><td>sm_86 · 68 SM</td><td class="num">3,186.5 Gbps (10.91×)</td><td class="num">1,765.9 Gbps (1.47×)</td><td class="num">294.9M (35.9×)</td><td class="num">11.52M (3.74×)</td><td class="num"><strong>0.94M (5.93× same-GPU)</strong></td></tr>
+          <tr><td><strong>RTX 4060 Ti</strong></td><td>Bare-Metal</td><td>sm_89 · 34 SM</td><td class="num">2,062.8 Gbps (4.94×)</td><td class="num">1,007.6 Gbps (1.18×)</td><td class="num">169.0M (33.2×)</td><td class="num">8.47M (4.72×)</td><td class="num">1.09M</td></tr>
+          <tr><td><strong>RTX 4070 SUPER</strong></td><td>Bare-Metal</td><td>sm_89 · 56 SM</td><td class="num">3,220.2 Gbps (5.78×)</td><td class="num">1,741.0 Gbps (1.19×)</td><td class="num">274.3M (27.1×)</td><td class="num">14.34M (4.27×)</td><td class="num">1.84M</td></tr>
+          <tr><td><strong>RTX 4080 SUPER</strong></td><td>Vast.ai (320W)</td><td>sm_89 · 80 SM</td><td class="num">4,823.2 Gbps (6.40×)</td><td class="num">2,527.8 Gbps (1.27×)</td><td class="num">359.5M (25.9×)</td><td class="num">20.65M (4.52×)</td><td class="num">2.61M</td></tr>
+          <tr><td><strong>RTX 4090</strong></td><td>Bare-Metal</td><td>sm_89 · 128 SM</td><td class="num">6,897.8 Gbps (10.99×)</td><td class="num">3,701.4 Gbps (1.20×)</td><td class="num">531.9M (31.8×)</td><td class="num">29.95M (4.47×)</td><td class="num">3.92M</td></tr>
+          <tr><td><strong>RTX 5060</strong></td><td>Bare-Metal</td><td>sm_120 · 30 SM</td><td class="num">2,155.4 Gbps (6.22×)</td><td class="num">1,237.1 Gbps (1.61×)</td><td class="num">223.4M (39.8×)</td><td class="num">9.07M (4.34×)</td><td class="num">1.18M</td></tr>
+          <tr><td><strong>RTX 5060 Ti</strong></td><td>Bare-Metal</td><td>sm_120 · 36 SM</td><td class="num">2,837.7 Gbps (6.06×)</td><td class="num">1,495.0 Gbps (1.60×)</td><td class="num">264.9M (35.7×)</td><td class="num">11.28M (4.46×)</td><td class="num">1.47M</td></tr>
+          <tr><td><strong>RTX 5070</strong></td><td>Vast.ai (180W)</td><td>sm_120 · 48 SM</td><td class="num">3,451.7 Gbps (4.99×)</td><td class="num">1,950.4 Gbps (1.55×)</td><td class="num">335.6M (35.9×)</td><td class="num">14.07M (4.12×)</td><td class="num">1.85M</td></tr>
+          <tr><td><strong>RTX 5070 Ti</strong></td><td>Bare-Metal</td><td>sm_120 · 70 SM</td><td class="num">5,150.9 Gbps (7.97×)</td><td class="num">2,825.9 Gbps (1.62×)</td><td class="num">481.7M (38.5×)</td><td class="num">20.61M (4.62×)</td><td class="num">2.71M</td></tr>
+          <tr><td><strong>RTX 5080</strong></td><td>Bare-Metal</td><td>sm_120 · 84 SM</td><td class="num">5,692.1 Gbps (7.38×)</td><td class="num">3,205.9 Gbps (1.55×)</td><td class="num">519.1M (36.7×)</td><td class="num">23.23M (4.77×)</td><td class="num">3.03M</td></tr>
+          <tr><td><strong>RTX 5090</strong></td><td>Vast.ai (500W)</td><td>sm_120 · 170 SM</td><td class="num">10,596.3 Gbps (9.73×)</td><td class="num">5,890.8 Gbps (1.39×)</td><td class="num">868.5M (36.4×)</td><td class="num">42.57M (4.83×)</td><td class="num"><strong>5.74M</strong></td></tr>
+          <tr><td><strong>B200</strong></td><td>Vast.ai (1000W)</td><td>sm_100 · 148 SM</td><td class="num">8,251.9 Gbps (1.96×)</td><td class="num">4,531.6 Gbps (1.77×)</td><td class="num">752.9M (28.2×)</td><td class="num">24.02M (2.99×)</td><td class="num">3.45M</td></tr>
+          <tr style="background:#fff1f2;"><td><strong style="color:#be123c;">Ascend 910B2</strong></td><td><a href="https://github.com/lcy1317/guomi-gpu/tree/CANN" target="_blank" rel="noopener" style="color:#be123c;font-weight:700;">CANN Branch</a></td><td>dav-2201 · 48 AIV</td><td class="num">282.3 Gbps (97.1% UB)</td><td class="num">189.1 Gbps (97.5% UB)</td><td class="num">9.39M (90.4% UB)</td><td class="num">559.3K (96.3% UB)</td><td class="num"><strong>85.0K (97.0% UB)</strong></td></tr>
         </tbody>
       </table>
     </div>
     <p style="margin:0.45em 0 0 0;font-size:0.76em;color:#64748b;">
-      * Strict matched-scope ratios: SM3 ratio compares raw 64B vs firefrogliu 64B (Multi-Block shown as absolute Gbps); SM4 compares CTR vs caixianzhang CTR; GAPS Table 4 Pairing baseline (158,991.15 op/s, RTX 3080 68 SMs, <em>Cybersecurity</em> 2024) ratio is shown strictly on RTX 3080.
+      * Strict matched-scope ratios on NVIDIA GPUs: SM3 ratio compares raw 64B vs firefrogliu 64B (Multi-Block shown as absolute Gbps); SM4 compares CTR vs caixianzhang CTR; GAPS Table 4 Pairing baseline (158,991.15 op/s, RTX 3080 68 SMs, <em>Cybersecurity</em> 2024) ratio is shown strictly on RTX 3080. Huawei Ascend 910B2 (<code>CANN</code> branch, 48 AIV @ 1.80 GHz) reports empirical hardware <code>% UB</code> (95.49% 24-op mean) without fabricating CUDA-baseline ratios.
     </p>
   </details>
 
