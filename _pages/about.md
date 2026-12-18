@@ -31,12 +31,13 @@ Zero Trust 6G Wireless Blockchain Networks!
       <a class="proj-btn" href="/guomi-gpu/#sec-baseline">⚡ vs SOTA Baselines</a>
       <a class="proj-btn" href="https://github.com/lcy1317/guomi-gpu" target="_blank" rel="noopener">💻 GitHub Repo</a>
       <a class="proj-btn" href="/guomi-gpu/#sec-ascend">🔥 Ascend 910B2 (CANN Branch)</a>
-      <a class="proj-btn" href="/guomi-gpu/guomi_v12_gpu_matrix.csv" target="_blank">📊 360-Row CSV</a>
+      <a class="proj-btn" href="/guomi-gpu/#sec-maca">⚡ MetaX C550 (MACA Branch)</a>
+      <a class="proj-btn" href="/guomi-gpu/guomi_v12_gpu_matrix.csv" target="_blank">📊 360-Row CUDA CSV</a>
     </div>
   </div>
 
   <p style="margin:0.4em 0 0.6em 0;font-size:0.92em;color:#334155;">
-    Modular C++17 / C99 / CUDA batch cryptography library for ShangMi algorithms (<strong>SM2 / SM3 / SM4 / SM9</strong>, <code>sm_80..sm_120</code>), featuring independently buildable CMake components, standard <code>find_package</code> / <code>pkg-config</code> packaging, a stable C99 ABI (<code>54</code> exported symbols), multi-stream reusable <code>GpuWorkspace</code> pools (<strong>1.49×–8.45×</strong> paired speedup), per-machine calibrated CPU/GPU routing, <code>37</code> compliance checks + <code>20/20</code> GmSSL 3.x interop, and a unified <strong>12-GPU (7 Bare-Metal + 5 Vast.ai Reference)</strong> <code>v13.1</code> matrix including an identical <strong>RTX 3080 (68 SMs)</strong> directly compared against GAPS Table 4.
+    Modular C++17 / C99 / GPU batch cryptography library for ShangMi algorithms (<strong>SM2 / SM3 / SM4 / SM9</strong>, <code>sm_80..sm_120</code> on <code>main</code>, plus dedicated <code>CANN</code> &amp; <code>MACA</code> branches), featuring independently buildable CMake components, standard <code>find_package</code> / <code>pkg-config</code> packaging, a stable C99 ABI (<code>54</code> exported symbols), multi-stream reusable <code>GpuWorkspace</code> pools (<strong>1.49×–8.45×</strong> paired speedup on CUDA; <strong>1.46×–7.61×</strong> on MetaX C550), per-machine calibrated CPU/GPU routing, <code>37</code> compliance checks + <code>20/20</code> GmSSL 3.x interop, and a unified <strong>14-Accelerator (12 NVIDIA GPUs + Ascend 910B2 + MetaX C550 · 414 rows)</strong> <code>v13.1</code> matrix including an identical <strong>RTX 3080 (68 SMs)</strong> directly compared against GAPS Table 4.
   </p>
 
   <div class="proj-notice">
@@ -50,13 +51,14 @@ Zero Trust 6G Wireless Blockchain Networks!
   <div class="proj-kpis">
     <div class="proj-kpi"><span class="proj-kpi-k">Same-GPU 3080 vs GAPS T4</span><span class="proj-kpi-v">5.93× – 31.87×</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">RTX 5060 Ti v13.1 Roofline</span><span class="proj-kpi-v">95.32% (24-op Mean)</span></div>
-    <div class="proj-kpi"><span class="proj-kpi-k">13-Accel v13.1 Matrix</span><span class="proj-kpi-v">384 / 384 Verified</span></div>
+    <div class="proj-kpi"><span class="proj-kpi-k">14-Accel v13.1 Matrix</span><span class="proj-kpi-v">414 / 414 Verified</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Ascend 910B2 (CANN Branch)</span><span class="proj-kpi-v">95.49% Roofline · 24/24</span></div>
+    <div class="proj-kpi"><span class="proj-kpi-k">MetaX C550 (MACA Branch)</span><span class="proj-kpi-v">95.02% Roofline · 30/30</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Peak SM9 Pairing (5090)</span><span class="proj-kpi-v">5.74M op/s</span></div>
   </div>
 
   <details open style="margin-top:0.6em;">
-    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">v13.1 12-GPU + Ascend 910B2 Benchmark Highlights (Click to toggle · <a href="/guomi-gpu/">Open Full 30-Op Interactive Charts →</a>)</summary>
+    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">v13.1 14-Accelerator Benchmark Highlights — 12 NVIDIA + Ascend 910B2 + MetaX C550 (Click to toggle · <a href="/guomi-gpu/">Open Full 30-Op Interactive Charts →</a>)</summary>
     <div class="proj-tbl-wrap">
       <table class="proj-tbl">
         <thead>
@@ -85,18 +87,19 @@ Zero Trust 6G Wireless Blockchain Networks!
           <tr><td><strong>RTX 5090</strong></td><td>Vast.ai (500W)</td><td>sm_120 · 170 SM</td><td class="num">10,596.3 Gbps (9.73×)</td><td class="num">5,890.8 Gbps (1.39×)</td><td class="num">868.5M (36.4×)</td><td class="num">42.57M (4.83×)</td><td class="num"><strong>5.74M</strong></td></tr>
           <tr><td><strong>B200</strong></td><td>Vast.ai (1000W)</td><td>sm_100 · 148 SM</td><td class="num">8,251.9 Gbps (1.96×)</td><td class="num">4,531.6 Gbps (1.77×)</td><td class="num">752.9M (28.2×)</td><td class="num">24.02M (2.99×)</td><td class="num">3.45M</td></tr>
           <tr style="background:#fff1f2;"><td><strong style="color:#be123c;">Ascend 910B2</strong></td><td><a href="https://github.com/lcy1317/guomi-gpu/tree/CANN" target="_blank" rel="noopener" style="color:#be123c;font-weight:700;">CANN Branch</a></td><td>dav-2201 · 48 AIV</td><td class="num">282.3 Gbps (97.1% UB)</td><td class="num">189.1 Gbps (97.5% UB)</td><td class="num">9.39M (90.4% UB)</td><td class="num">559.3K (96.3% UB)</td><td class="num"><strong>85.0K (97.0% UB)</strong></td></tr>
+          <tr style="background:#f5f3ff;"><td><strong style="color:#6d28d9;">MetaX C550</strong></td><td><a href="https://github.com/lcy1317/guomi-gpu/tree/MACA" target="_blank" rel="noopener" style="color:#6d28d9;font-weight:700;">MACA Branch</a></td><td>xcore1002 · 104 AP</td><td class="num">2,659.0 Gbps (95.4% UB)</td><td class="num">2,125.6 Gbps (95.5% UB)</td><td class="num">203.2M (90.3% UB)</td><td class="num">8.57M (95.2% UB)</td><td class="num"><strong>1.38M (98.7% UB)</strong></td></tr>
         </tbody>
       </table>
     </div>
     <p style="margin:0.45em 0 0 0;font-size:0.76em;color:#64748b;">
-      * Strict matched-scope ratios on NVIDIA GPUs: SM3 ratio compares raw 64B vs firefrogliu 64B (Multi-Block shown as absolute Gbps); SM4 compares CTR vs caixianzhang CTR; GAPS Table 4 Pairing baseline (158,991.15 op/s, RTX 3080 68 SMs, <em>Cybersecurity</em> 2024) ratio is shown strictly on RTX 3080. Huawei Ascend 910B2 (<code>CANN</code> branch, 48 AIV @ 1.80 GHz) reports empirical hardware <code>% UB</code> (95.49% 24-op mean) without fabricating CUDA-baseline ratios.
+      * Strict matched-scope ratios on NVIDIA GPUs: SM3 ratio compares raw 64B vs firefrogliu 64B (Multi-Block shown as absolute Gbps); SM4 compares CTR vs caixianzhang CTR; GAPS Table 4 Pairing baseline (158,991.15 op/s, RTX 3080 68 SMs, <em>Cybersecurity</em> 2024) ratio is shown strictly on RTX 3080. Huawei Ascend 910B2 (<code>CANN</code> branch, 48 AIV @ 1.80 GHz; 24-op mean <code>95.49%</code>) and MetaX C550 (<code>MACA</code> branch, 104 AP @ 1.60 GHz; 24-op mean <code>95.02%</code>, 30/30 ops verified) report first-principles silicon <code>% UB</code> without fabricating CUDA-baseline ratios.
     </p>
   </details>
 
   <details open style="margin-top:0.65em;">
     <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#9f1239;">Huawei Ascend 910B2 NPU (Dedicated <a href="https://github.com/lcy1317/guomi-gpu/tree/CANN" target="_blank" rel="noopener"><code>CANN</code> Branch</a> · CANN 9.0.0 · 95.49% Empirical Hardware UB · <a href="/guomi-gpu/#sec-ascend">Full 24-Op Breakdown →</a>)</summary>
     <p style="margin:0.35em 0 0.45em 0;font-size:0.80em;color:#475569;">
-      Maintained on the isolated <code>CANN</code> branch (default <code>main</code> remains zero-CANN CUDA/CPU). Calibrated strictly from standalone Ascend 910B2 (<code>dav-2201</code>, 48 AIV @ 1.80 GHz, 192 MiB L2, 64 GiB HBM2e) silicon ceilings: <strong>24/24 operators ≤97.75% UB</strong>, <strong>95.49%</strong> composite utilization (SM4 <code>96.70%</code>, SM3 <code>96.77%</code>, SM2 <code>93.13%</code>, SM9 <code>95.71%</code>), <strong>6/6 CTest</strong> &amp; <strong>33/33</strong> compliance PASS.
+      Maintained on the isolated <code>CANN</code> branch (default <code>main</code> remains zero-CANN CUDA/CPU). Calibrated strictly from standalone Ascend 910B2 (<code>dav-2201</code>, 48 AIV @ 1.80 GHz, 192 MiB L2, 64 GiB HBM2e) silicon ceilings (48 AIV vector cores only; 24 AIC matrix cores unused): <strong>24/24 operators ≤97.75% UB</strong>, <strong>95.49%</strong> composite utilization (SM4 <code>96.70%</code>, SM3 <code>96.77%</code>, SM2 <code>93.13%</code>, SM9 <code>95.71%</code>), <strong>6/6 CTest</strong> &amp; <strong>33/33</strong> compliance PASS.
     </p>
     <div class="proj-tbl-wrap">
       <table class="proj-tbl">
@@ -120,6 +123,39 @@ Zero Trust 6G Wireless Blockchain Networks!
             <td class="num">9.39M / 559.3K op/s</td>
             <td class="num">85.0K / 7.32M / 2.39M</td>
             <td class="num"><strong>95.49%</strong> (up to 3.33×)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details open style="margin-top:0.65em;">
+    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#6d28d9;">MetaX C550 GPU (Dedicated <a href="https://github.com/lcy1317/guomi-gpu/tree/MACA" target="_blank" rel="noopener"><code>MACA</code> Branch</a> · MACA 3.10.2 · 95.02% First-Principles Silicon UB · <a href="/guomi-gpu/#sec-maca">Full 30-Op Breakdown →</a>)</summary>
+    <p style="margin:0.35em 0 0.45em 0;font-size:0.80em;color:#475569;">
+      Maintained on the isolated <code>MACA</code> branch (default <code>main</code> remains zero-MACA CUDA/CPU). Calibrated strictly from standalone MetaX C550 (<code>xcore1002</code>, 104 APs @ 1.60 GHz, wave64, 8.0 MiB L2, 64 GiB HBM2e) silicon microbenchmarks: <strong>24/24 canonical operators ≤98.66% UB</strong>, <strong>95.02%</strong> composite utilization (SM4 <code>95.48%</code>, SM3 <code>95.47%</code>, SM2 <code>92.55%</code>, SM9 Core <code>95.12%</code>, SM9 Schemes <code>95.83%</code>), <strong>30/30</strong> verified 10-run Tier-1/2 + <strong>30/30</strong> Tier-3 E2E, <code>GpuWorkspace</code> <strong>1.46×–7.61×</strong>, <strong>6/6 CTest</strong>, <strong>37/37</strong> compliance (0 SKIP), and 15s 4-stream soak PASS.
+    </p>
+    <div class="proj-tbl-wrap">
+      <table class="proj-tbl">
+        <thead>
+          <tr>
+            <th>Accelerator / Branch</th>
+            <th>Arch / Cores</th>
+            <th class="num">SM3 Multi / 1K</th>
+            <th class="num">SM4-CTR / ECB</th>
+            <th class="num">SM2 Sign / Verify</th>
+            <th class="num">SM9 Pairing / G1 / G2 Fix</th>
+            <th class="num">24-Op Hardware UB</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>MetaX C550</strong> (<code>MACA</code>)</td>
+            <td>xcore1002 · 104 AP</td>
+            <td class="num">2,659.0 / 2,378.9 Gbps</td>
+            <td class="num">2,125.6 / 2,124.7 Gbps</td>
+            <td class="num">203.2M / 8.57M op/s</td>
+            <td class="num">1.38M / 200.7M / 76.53M</td>
+            <td class="num"><strong>95.02%</strong> (GT Exp 1.82×, Pairing 1.19×)</td>
           </tr>
         </tbody>
       </table>
