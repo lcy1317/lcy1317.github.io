@@ -30,6 +30,7 @@ Zero Trust 6G Wireless Blockchain Networks!
       <a class="proj-btn proj-btn-primary" href="/guomi-gpu/">🚀 Live Interactive Dashboard</a>
       <a class="proj-btn" href="/guomi-gpu/#sec-baseline">⚡ vs SOTA Baselines</a>
       <a class="proj-btn" href="https://github.com/lcy1317/guomi-gpu" target="_blank" rel="noopener">💻 GitHub Repo</a>
+      <a class="proj-btn" href="/guomi-gpu/#sec-ascend">🔥 Ascend 910B2 (CANN Branch)</a>
       <a class="proj-btn" href="/guomi-gpu/guomi_v12_gpu_matrix.csv" target="_blank">📊 360-Row CSV</a>
     </div>
   </div>
@@ -50,6 +51,7 @@ Zero Trust 6G Wireless Blockchain Networks!
     <div class="proj-kpi"><span class="proj-kpi-k">Same-GPU 3080 vs GAPS T4</span><span class="proj-kpi-v">5.93× – 31.87×</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">RTX 5060 Ti v13.1 Roofline</span><span class="proj-kpi-v">95.32% (24-op Mean)</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">12-GPU v13.1 Matrix</span><span class="proj-kpi-v">360 / 360 Verified</span></div>
+    <div class="proj-kpi"><span class="proj-kpi-k">Ascend 910B2 (CANN Branch)</span><span class="proj-kpi-v">95.49% Roofline · 24/24</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Peak SM9 Pairing (5090)</span><span class="proj-kpi-v">5.74M op/s</span></div>
   </div>
 
@@ -88,6 +90,39 @@ Zero Trust 6G Wireless Blockchain Networks!
     <p style="margin:0.45em 0 0 0;font-size:0.76em;color:#64748b;">
       * Strict matched-scope ratios: SM3 ratio compares raw 64B vs firefrogliu 64B (Multi-Block shown as absolute Gbps); SM4 compares CTR vs caixianzhang CTR; GAPS Table 4 Pairing baseline (158,991.15 op/s, RTX 3080 68 SMs, <em>Cybersecurity</em> 2024) ratio is shown strictly on RTX 3080.
     </p>
+  </details>
+
+  <details open style="margin-top:0.65em;">
+    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#9f1239;">Huawei Ascend 910B2 NPU (Dedicated <a href="https://github.com/lcy1317/guomi-gpu/tree/CANN" target="_blank" rel="noopener"><code>CANN</code> Branch</a> · CANN 9.0.0 · 95.49% Empirical Hardware UB · <a href="/guomi-gpu/#sec-ascend">Full 24-Op Breakdown →</a>)</summary>
+    <p style="margin:0.35em 0 0.45em 0;font-size:0.80em;color:#475569;">
+      Maintained on the isolated <code>CANN</code> branch (default <code>main</code> remains zero-CANN CUDA/CPU). Calibrated strictly from standalone Ascend 910B2 (<code>dav-2201</code>, 48 AIV @ 1.80 GHz, 192 MiB L2, 64 GiB HBM2e) silicon ceilings: <strong>24/24 operators ≤97.75% UB</strong>, <strong>95.49%</strong> composite utilization (SM4 <code>96.70%</code>, SM3 <code>96.77%</code>, SM2 <code>93.13%</code>, SM9 <code>95.71%</code>), <strong>6/6 CTest</strong> &amp; <strong>33/33</strong> compliance PASS.
+    </p>
+    <div class="proj-tbl-wrap">
+      <table class="proj-tbl">
+        <thead>
+          <tr>
+            <th>Accelerator / Branch</th>
+            <th>Arch / Cores</th>
+            <th class="num">SM3 Multi / 1K</th>
+            <th class="num">SM4-CTR / ECB</th>
+            <th class="num">SM2 Sign / Verify</th>
+            <th class="num">SM9 Pairing / G1 / G2 Fix</th>
+            <th class="num">24-Op Hardware UB</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ascend 910B2</strong> (<code>CANN</code>)</td>
+            <td>dav-2201 · 48 AIV</td>
+            <td class="num">282.3 / 253.3 Gbps</td>
+            <td class="num">189.1 / 185.4 Gbps</td>
+            <td class="num">9.39M / 559.3K op/s</td>
+            <td class="num">85.0K / 7.32M / 2.39M</td>
+            <td class="num"><strong>95.49%</strong> (up to 3.33×)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
   </details>
 </div>
 
