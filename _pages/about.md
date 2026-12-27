@@ -25,7 +25,7 @@ Zero Trust 6G Wireless Blockchain Networks!
 
 <div class="proj-card">
   <div class="proj-header">
-    <div class="proj-title">OpenSMX (guomi-gpu) <span class="proj-ver">v14.4</span></div>
+    <div class="proj-title">OpenSMX (guomi-gpu) <span class="proj-ver">v14.5</span></div>
     <div class="proj-actions">
       <a class="proj-btn proj-btn-primary" href="/guomi-gpu/">🚀 Live Interactive Dashboard</a>
       <a class="proj-btn" href="/guomi-gpu/#sec-baseline">⚡ vs SOTA Baselines</a>
@@ -37,20 +37,20 @@ Zero Trust 6G Wireless Blockchain Networks!
   </div>
 
   <p style="margin:0.4em 0 0.6em 0;font-size:0.92em;color:#334155;">
-    Modular C++17 / C99 / GPU batch cryptography library for ISO/IEC &amp; GB/T ShangMi standards (<strong>SM2 / SM3 + SM3-HMAC / SM4 + SM4-GCM AEAD / SM9</strong>, aligned with <strong>GB/T 33560-2026</strong> &amp; <strong>GB/T 36624 / RFC 8998</strong>; <code>sm_80..sm_120</code> on <code>main</code>, plus dedicated <code>CANN</code> &amp; <code>MACA</code> branches), featuring independently buildable CMake components, standard <code>find_package(OpenSMX 14.4)</code> / <code>pkg-config</code> packaging, a stable C99 ABI (<code>69</code> exported symbols, <code>SOVERSION 1</code>), multi-stream reusable <code>GpuWorkspace</code> pools (<strong>1.72×–3.15×</strong> 4-stream speedup on CUDA with <strong>2.44×</strong> faster <code>sm4_gcm_1m</code> vs v13.2; <strong>1.33×–5.53×</strong> on MetaX C550; <strong>1.03×–1.70×</strong> on Ascend 910B2), <code>v14.4</code> upgrades (4-warp cooperative small-batch SM9 pairing kernel <code>k_miller_small</code> + branchless x86-64 <code>cmovnz</code> host public master verification &amp; 13×16 GT table builder surging Tier-3 <strong>IBS Verify 2.75× [N=1 2.93×]</strong>, <strong>IBE Decap 2.29×</strong>, <strong>KA SKeyGen 2.29×/2.21×</strong>, <strong>IBS Sign 1.49×</strong>, <strong>IBE Encap 1.14×</strong>; SM2 compact spans + <code>uint4</code> I/O + <code>W=2Y</code> verify pushing <strong>SM2 Sign past 9.03M op/s</strong> &amp; <strong>Verify to 5.85M</strong>; alongside Tier-1/2 <strong>SM9 Pairing 1.487M</strong>, <strong>SM3-HMAC 2,426 Gbps</strong> [98.66% UB], <strong>SM4 BS32 1,626 / 1,599 Gbps</strong>, and <strong>SM4-GCM 1,317 / 781 Gbps</strong>), <code>41</code> compliance checks + <code>24/24</code> GmSSL 3.x &amp; OpenSSL 3.x interop, and a unified <strong>14-Accelerator (RTX 5060 Ti <code>v14.4</code> + 11 NVIDIA / Ascend 910B2 / MetaX C550 <code>v13.2</code> · 470 verified rows across 34 ops)</strong> matrix including an identical <strong>RTX 3080 (68 SMs)</strong> directly compared against GAPS Table 4.
+    Modular C++17 / C99 / GPU batch cryptography library for ISO/IEC &amp; GB/T ShangMi standards (<strong>SM2 / SM3 + SM3-HMAC / SM4 + SM4-GCM AEAD / SM9</strong>, aligned with <strong>GB/T 33560-2026</strong> &amp; <strong>GB/T 36624 / RFC 8998</strong>; <code>sm_80..sm_120</code> on <code>main</code>, plus dedicated <code>CANN</code> &amp; <code>MACA</code> branches), featuring independently buildable CMake components, standard <code>find_package(OpenSMX 14.5)</code> / <code>pkg-config</code> packaging, a stable C99 ABI (<code>69</code> exported symbols, <code>SOVERSION 1</code>), multi-stream reusable <code>GpuWorkspace</code> pools (<strong>1.65×–3.11×</strong> 4-stream speedup on CUDA with <strong>2.42×</strong> faster <code>sm4_gcm_1m</code> vs v13.2; <strong>1.33×–5.53×</strong> on MetaX C550; <strong>1.03×–1.70×</strong> on Ascend 910B2), <code>v14.5</code> upgrades (SM2 <code>d_dA_inv1d_R</code> elimination + <code>.L2::64B</code> prefetch lifting Tier-1 <strong>SM2 Sign +5.1% to 280.65M</strong> &amp; <strong>Fixed PMul +5.8% to 279.72M</strong>; SM9 <code>uint4</code> SMEM + paired <code>fp4_sqr_x2</code> lifting <strong>Pairing +3.0% to 1.531M</strong> &amp; <strong>IBE Decap to 1.525M</strong>; Tier-3 validated public-master reuse, dual-4-lane <code>Ppub</code> G1 windows, 3-helper SM2 CSPRNG, and AVX2 non-temporal 3 MiB staging surging <strong>KA MsgExch 2.55× [N=1 3.03×]</strong>, <strong>IBE Encap 1.81× [N=1 2.00×]</strong>, <strong>IBS Sign 1.22×</strong>, <strong>KA SKeyGen 1.20×</strong>, <strong>SM2 Sign+DER 9.86M [1.17×]</strong>, <strong>SM3-HMAC 135.5 Gbps</strong>, and <strong>SM4-GCM Dec 60.9 Gbps [1.14×]</strong>), <code>41</code> compliance checks + <code>24/24</code> GmSSL 3.x &amp; OpenSSL 3.x interop, and a unified <strong>14-Accelerator (RTX 5060 Ti <code>v14.5</code> + 11 NVIDIA / Ascend 910B2 / MetaX C550 <code>v13.2</code> · 470 verified rows across 34 ops)</strong> matrix including an identical <strong>RTX 3080 (68 SMs)</strong> directly compared against GAPS Table 4.
   </p>
 
   <div class="proj-notice">
-    <strong>License &amp; Citation:</strong> Released under the standard <strong>MIT License</strong> (<code>LICENSE</code> / <code>LICENSE.txt</code>). Academic citation is appreciated when referencing benchmark results (<code>OpenSMX</code> / <code>guomi-gpu</code>, release <code>v14.4.0</code>).
+    <strong>License &amp; Citation:</strong> Released under the standard <strong>MIT License</strong> (<code>LICENSE</code> / <code>LICENSE.txt</code>). Academic citation is appreciated when referencing benchmark results (<code>OpenSMX</code> / <code>guomi-gpu</code>, release <code>v14.5.0</code>).
   </div>
 
-  <a class="proj-preview" href="/guomi-gpu/" title="Click to open the interactive v14.4 14-accelerator dashboard">
-    <img src="images/guomi_gpu_v13_preview.png" alt="OpenSMX (guomi-gpu) v14.4 14-Accelerator Interactive Dashboard Preview" />
+  <a class="proj-preview" href="/guomi-gpu/" title="Click to open the interactive v14.5 14-accelerator dashboard">
+    <img src="images/guomi_gpu_v13_preview.png" alt="OpenSMX (guomi-gpu) v14.5 14-Accelerator Interactive Dashboard Preview" />
   </a>
 
   <div class="proj-kpis">
     <div class="proj-kpi"><span class="proj-kpi-k">Same-GPU 3080 vs GAPS T4</span><span class="proj-kpi-v">5.65× – 31.36×</span></div>
-    <div class="proj-kpi"><span class="proj-kpi-k">RTX 5060 Ti v14.4 Unified UB</span><span class="proj-kpi-v">95.32% (All ≤98.95%)</span></div>
+    <div class="proj-kpi"><span class="proj-kpi-k">RTX 5060 Ti v14.5 Tightened UB</span><span class="proj-kpi-v">95.47% (All ≤99.10%)</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">14-Accel Matrix</span><span class="proj-kpi-v">470 / 470 Verified</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">Ascend 910B2 (CANN Branch)</span><span class="proj-kpi-v">95.60% (26-op) · 28/28</span></div>
     <div class="proj-kpi"><span class="proj-kpi-k">MetaX C550 (MACA Branch)</span><span class="proj-kpi-v">GCM 97.26% UB · 34/34</span></div>
@@ -58,7 +58,7 @@ Zero Trust 6G Wireless Blockchain Networks!
   </div>
 
   <details open style="margin-top:0.6em;">
-    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">14-Accelerator Benchmark Highlights — RTX 5060 Ti v14.4 + 11 NVIDIA / Ascend 910B2 / MetaX C550 v13.2 (Click to toggle · <a href="/guomi-gpu/">Open Full 34-Op Interactive Charts →</a>)</summary>
+    <summary style="cursor:pointer;font-size:0.86em;font-weight:700;color:#0f172a;">14-Accelerator Benchmark Highlights — RTX 5060 Ti v14.5 + 11 NVIDIA / Ascend 910B2 / MetaX C550 v13.2 (Click to toggle · <a href="/guomi-gpu/">Open Full 34-Op Interactive Charts →</a>)</summary>
     <div class="proj-tbl-wrap">
       <table class="proj-tbl">
         <thead>
@@ -80,7 +80,7 @@ Zero Trust 6G Wireless Blockchain Networks!
           <tr><td><strong>RTX 4080 SUPER</strong></td><td>Vast.ai (320W)</td><td>sm_89 · 80 SM</td><td class="num">4,800.0 Gbps (6.58×)</td><td class="num">4,417.3 / 4,148.2 Gbps</td><td class="num">2,331.0 / 1,013.4 Gbps</td><td class="num">367.2M / 19.63M</td><td class="num">2.47M</td></tr>
           <tr><td><strong>RTX 4090</strong></td><td>Bare-Metal</td><td>sm_89 · 128 SM</td><td class="num">6,900.3 Gbps (10.23×)</td><td class="num">6,010.2 / 5,712.3 Gbps</td><td class="num">3,300.2 / 1,466.4 Gbps</td><td class="num">531.9M / 29.99M</td><td class="num">3.90M</td></tr>
           <tr><td><strong>RTX 5060</strong></td><td>Bare-Metal</td><td>sm_120 · 30 SM</td><td class="num">2,245.7 Gbps (6.37×)</td><td class="num">1,781.8 / 1,640.4 Gbps</td><td class="num">996.2 / 535.5 Gbps</td><td class="num">224.9M / 9.08M</td><td class="num">1.18M</td></tr>
-          <tr><td><strong>RTX 5060 Ti</strong> <em>(v14.4)</em></td><td>Bare-Metal</td><td>sm_120 · 36 SM</td><td class="num">2,853.1 Gbps (6.07×)</td><td class="num"><strong>2,426.0</strong> / 2,154.4 Gbps</td><td class="num"><strong>1,317.0 / 781.3 Gbps</strong></td><td class="num">267.1M / 11.30M</td><td class="num"><strong>1.49M</strong></td></tr>
+          <tr><td><strong>RTX 5060 Ti</strong> <em>(v14.5)</em></td><td>Bare-Metal</td><td>sm_120 · 36 SM</td><td class="num">2,861.1 Gbps (6.05×)</td><td class="num"><strong>2,436.8</strong> / 2,157.1 Gbps</td><td class="num"><strong>1,287.9 / 784.7 Gbps</strong></td><td class="num"><strong>280.6M</strong> / 11.32M</td><td class="num"><strong>1.53M</strong></td></tr>
           <tr><td><strong>RTX 5070</strong></td><td>Vast.ai (180W)</td><td>sm_120 · 48 SM</td><td class="num">3,546.1 Gbps (5.10×)</td><td class="num">2,951.6 / 2,710.8 Gbps</td><td class="num">1,559.7 / 797.5 Gbps</td><td class="num">341.8M / 14.32M</td><td class="num">1.86M</td></tr>
           <tr><td><strong>RTX 5070 Ti</strong></td><td>Bare-Metal</td><td>sm_120 · 70 SM</td><td class="num">5,167.1 Gbps (7.92×)</td><td class="num">4,179.0 / 3,875.8 Gbps</td><td class="num">2,200.9 / 1,110.8 Gbps</td><td class="num">479.0M / 20.58M</td><td class="num">2.69M</td></tr>
           <tr><td><strong>RTX 5080</strong></td><td>Bare-Metal</td><td>sm_120 · 84 SM</td><td class="num">5,663.7 Gbps (7.35×)</td><td class="num">4,640.4 / 4,329.6 Gbps</td><td class="num">2,524.3 / 1,119.2 Gbps</td><td class="num">516.4M / 23.13M</td><td class="num">2.99M</td></tr>
